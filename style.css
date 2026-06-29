@@ -1,0 +1,929 @@
+/* ===========================
+   My Wellness Website - CSS
+   ========================== */
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* ===========================
+   Navigation Bar
+   ========================== */
+
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.logo {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.nav-menu a.active {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-bottom: 2px solid white;
+}
+
+/* ===========================
+   Banner Section
+   ========================== */
+
+.banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.banner-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.banner-content p {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.banner-content .tagline {
+    font-size: 1.1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ===========================
+   Page Header
+   ========================== */
+
+.page-header {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin-top: 2rem;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 1200px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.95;
+}
+
+/* ===========================
+   Container & Sections
+   ========================== */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.content-section {
+    background: white;
+    margin: 2rem auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.content-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-left: 5px solid #667eea;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.content-box h2 {
+    color: #667eea;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+.content-box p {
+    color: #555;
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+.highlight-box {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    border-left: 5px solid #f5576c;
+}
+
+.highlight-box h2 {
+    color: #c1440e;
+}
+
+/* ===========================
+   Intro Cards
+   ========================== */
+
+.intro-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(102, 126, 234, 0.4);
+}
+
+/* ===========================
+   CTA Button & Sections
+   ========================== */
+
+.cta-section {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cta-section h3 {
+    color: #667eea;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.cta-section p {
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.5);
+}
+
+/* ===========================
+   Two Column Layout
+   ========================== */
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.left-box, .right-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+.left-box h2, .right-box h2 {
+    color: #667eea;
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+}
+
+/* ===========================
+   Stress List
+   ========================== */
+
+.stress-list {
+    list-style: none;
+    padding: 0;
+}
+
+.stress-list li {
+    padding: 1rem 0;
+    border-bottom: 1px solid #ddd;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.stress-list li:last-child {
+    border-bottom: none;
+}
+
+.stress-list strong {
+    color: #667eea;
+}
+
+/* ===========================
+   Effects Grid
+   ========================== */
+
+.effects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.effect-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #f5576c;
+}
+
+.effect-item h4 {
+    color: #f5576c;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.effect-item p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ===========================
+   Stress Levels
+   ========================== */
+
+.stress-levels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.level {
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.level-1 {
+    background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+}
+
+.level-2 {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.level-3 {
+    background: linear-gradient(135deg, #ff6a88 0%, #ff6a88 100%);
+}
+
+.level h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.level p {
+    font-size: 0.95rem;
+}
+
+.level:hover {
+    transform: scale(1.05);
+}
+
+/* ===========================
+   Tips Grid
+   ========================== */
+
+.section-title {
+    color: #667eea;
+    font-size: 2rem;
+    margin: 3rem 0 2rem 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.tip-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #667eea;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tip-card.bonus {
+    border-top: 5px solid #f5576c;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.tip-number {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.tip-card.bonus .tip-number {
+    background: #f5576c;
+}
+
+.tip-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.tip-card p {
+    color: #555;
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.tip-action {
+    background: rgba(102, 126, 234, 0.1);
+    color: #667eea;
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tip-card.bonus .tip-action {
+    background: rgba(245, 87, 108, 0.1);
+    color: #f5576c;
+}
+
+.tip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   Habits Table
+   ========================== */
+
+.habits-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+
+.habits-table {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.habit-row {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 2rem;
+    align-items: start;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.habit-time {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #667eea;
+}
+
+.habit-activity strong {
+    color: #333;
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.habit-activity p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ===========================
+   Quick Tips
+   ========================== */
+
+.quick-tips {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+    border-left: 5px solid #f5576c;
+}
+
+.quick-tips h3 {
+    color: #f5576c;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.quick-tips ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.quick-tips li {
+    background: white;
+    padding: 1rem;
+    border-radius: 5px;
+    color: #555;
+    font-size: 1rem;
+}
+
+/* ===========================
+   Quote Box
+   ========================== */
+
+.quote-box {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 3rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    margin: 2rem 0;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+.quote {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.quote-author {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===========================
+   Reflection Boxes
+   ========================== */
+
+.reflection-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+.reflection-box h2 {
+    color: #667eea;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.reflection-box p {
+    color: #555;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* ===========================
+   Three Column Layout
+   ========================== */
+
+.three-column {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.reflection-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #667eea;
+}
+
+.reflection-card h3 {
+    color: #667eea;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.reflection-card.middle {
+    border-top: 5px solid #f5576c;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.reflection-card.middle h3 {
+    color: #c1440e;
+}
+
+.feeling-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feeling-list li {
+    padding: 0.8rem 0;
+    color: #555;
+    font-size: 1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.feeling-list li:last-child {
+    border-bottom: none;
+}
+
+.better-text {
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.change-text {
+    color: #f5576c;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.change-list {
+    list-style: none;
+    padding: 0;
+}
+
+.change-list li {
+    padding: 0.8rem 0;
+    color: #555;
+    font-size: 1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.change-list li:last-child {
+    border-bottom: none;
+}
+
+/* ===========================
+   Emotion Management
+   ========================== */
+
+.emotion-management {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.emotion-item {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.emotion-item h4 {
+    color: #667eea;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.emotion-item p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* ===========================
+   Learning Points
+   ========================== */
+
+.learnings-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+.learnings-box h2 {
+    color: #667eea;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.learning-points {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.learning-item {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.learning-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.learning-item p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* ===========================
+   Message Box
+   ========================== */
+
+.message-box {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 2.5rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+    box-shadow: 0 8px 20px rgba(245, 87, 108, 0.3);
+}
+
+.message-box h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.message-box p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+.signature {
+    margin-top: 1.5rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ===========================
+   Resources Box
+   ========================== */
+
+.resources-box {
+    background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+
+.resources-box h2 {
+    color: #0c5460;
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+}
+
+.resources-box p {
+    color: #0c5460;
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+.resources-list {
+    list-style: none;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.resources-list li {
+    padding: 0.8rem 0;
+    color: #0c5460;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(12, 84, 96, 0.1);
+}
+
+.resources-list li:last-child {
+    border-bottom: none;
+}
+
+.important {
+    background: white;
+    color: #0c5460;
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* ===========================
+   Footer
+   ========================== */
+
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.footer p {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+/* ===========================
+   Responsive Design
+   ========================== */
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .banner-content h1 {
+        font-size: 2rem;
+    }
+
+    .two-column,
+    .three-column,
+    .stress-levels,
+    .emotion-management {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .habit-row {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-tips ul {
+        grid-template-columns: 1fr;
+    }
+
+    .effect-item {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .banner-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .banner-content p {
+        font-size: 1rem;
+    }
+
+    .learning-item {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+}
